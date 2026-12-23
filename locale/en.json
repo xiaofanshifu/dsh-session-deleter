@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Session Deleter",
+    "description": "Adds a 'Delete session' entry to the session context menu, permanently clearing physical logs, projection cache rows, and workspace registry references (built-in has archive only, no delete). The currently viewed session cannot be deleted."
+  }
+}
